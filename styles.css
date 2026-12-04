@@ -1,0 +1,306 @@
+:root {
+  --background: #f4f1eb;
+  --surface: #fffefa;
+  --text: #202722;
+  --muted: #68716b;
+  --accent: #9b513b;
+  --border: #dedbd2;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+header,
+main,
+footer {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px 32px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--border);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.2rem;
+  letter-spacing: .04em;
+}
+
+nav {
+  display: flex;
+  gap: 24px;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+nav a,
+footer a {
+  color: var(--text);
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+section {
+  padding: 64px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+#inicio {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 48px;
+  align-items: center;
+  padding: 88px 0;
+}
+
+#inicio > div h2 {
+  max-width: 650px;
+  margin: 0 0 16px;
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  line-height: 1.05;
+  letter-spacing: -.05em;
+}
+
+#inicio > div p,
+#sobre p {
+  max-width: 620px;
+  color: var(--muted);
+  font-size: 1.1rem;
+}
+
+aside {
+  padding: 28px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+aside h2 {
+  margin-bottom: 4px;
+  color: var(--accent);
+  font-size: .75rem;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+aside p {
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+aside p:last-child {
+  margin-bottom: 0;
+}
+
+#trabalhos > h2,
+#sobre > h2,
+#links > h2,
+#contacto > h2 {
+  margin: 0 0 28px;
+  font-size: 2rem;
+  letter-spacing: -.03em;
+}
+
+.projects {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+article {
+  min-width: 0;
+  padding: 22px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+article img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: 7px;
+}
+
+article h3 {
+  margin: 0 0 8px;
+  font-size: 1.35rem;
+}
+
+article p {
+  color: var(--muted);
+}
+
+.video-project {
+  grid-column: 1 / -1;
+}
+
+.photo-project {
+  grid-column: 1 / -1;
+}
+
+.video-showcase {
+  display: grid;
+  grid-template-columns: minmax(0, .7fr) minmax(0, 1fr);
+  gap: 24px;
+}
+
+.video-item {
+  min-width: 0;
+  padding: 20px;
+  background: var(--background);
+  border-radius: 8px;
+}
+
+.video-item h4 {
+  margin: 0 0 14px;
+  font-size: 1rem;
+}
+
+.short-video {
+  width: 100%;
+  max-width: 280px;
+  aspect-ratio: 9 / 16;
+}
+
+.drive-preview {
+  width: 100%;
+  height: 440px;
+}
+
+.short-video iframe,
+.drive-preview iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  border-radius: 6px;
+}
+
+.instagram-posts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin: 24px 0;
+}
+
+.instagram-post {
+  min-width: 0;
+  padding: 18px;
+  background: var(--background);
+  border-radius: 8px;
+}
+
+.instagram-post h4,
+.photo-project > h4 {
+  margin: 0 0 14px;
+}
+
+.instagram-post iframe {
+  width: 100%;
+  height: 520px;
+  border: 0;
+  border-radius: 6px;
+  background: var(--surface);
+}
+
+.portfolio-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.portfolio-links a {
+  padding: 12px 16px;
+  background: var(--background);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+#links ul {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+
+#links li a {
+  display: block;
+  padding: 14px 18px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+footer {
+  color: var(--muted);
+  font-size: .9rem;
+}
+
+@media (max-width: 650px) {
+  header,
+  main,
+  footer {
+    padding-right: 20px;
+    padding-left: 20px;
+  }
+
+  header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  nav {
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  section,
+  #inicio {
+    padding: 48px 0;
+  }
+
+  #inicio,
+  .projects,
+  .video-showcase,
+  .instagram-posts,
+  #links ul {
+    grid-template-columns: 1fr;
+  }
+
+  .video-project {
+    grid-column: auto;
+  }
+
+  .photo-project {
+    grid-column: auto;
+  }
+
+  .short-video {
+    margin: 0 auto;
+  }
+
+  .drive-preview {
+    height: 360px;
+  }
+}
